@@ -1,8 +1,8 @@
 {
- "surum": "26.12.042305",
+ "surum": "26.12.042337",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Güncelleme ekranı (Ayarlar › Güncelleme), turuncu sürüm yazısı, geniş giriş pencereleri",
- "sha256": "733f9137fd26db9c4adfc436a471b743c249336f4156a72488f32d2bf235a053",
- "imza": "xjrt0nhYO/Oo4oRYhZFh8GloYMX4tZIlmtE1ZVaE3PAp1Y6145KloVPUKHpS5qlgUrWKzE+8aIqldQWOCvuCEUF+nNlS+S0VGWcUFTtOvswGJ8LFLHYIJSOPSK+++OrmZ/iIL1ZfazBnz98fhVa5rr592j+su8kQkBda+pLZ8PaB0YnPbC+2kX1UHTUoWEfPMtC94lZvA8uwrr1OwWxvaflI9qXC82PFMlWC7VuYjCAdPKToCh3l/6xKW2wo+AQGbSQjGeOQErWGBAT6/LvSxydt+8NbL7TsH3II98pcCa6YzM8g6UQGg3EaCRdYHFfuqteck4pfUCYarUCOFkxg32iTn6ocAs48XIgnmSLCnGadh24IKhdypO1NPSmKBg2jSLKnEbzmu/PJ1Ev+8YvyYPyeCo5tPIXQMVjH7+0qP1iWXlErVmvLuw0g9JIYdFKtvoslsHi6ccVRPrM7QMD8aKHYxUsuT7DVp7nIdcSpL2gG0KpYaIQgTtJtgvEOcR93"
+ "not": "Sol altta ilin hava durumu; tuş ipucu yazıları kaldırıldı",
+ "sha256": "f8a014694f127b250f44c68a97e5baeb3ab4df2813ca91b713660a51f4dce765",
+ "imza": "pu/kXxRu/9eEurgNtqd4/j/NvOwKsI5BUIXxSYMXhXEuyWioM0/UqhX5xG8Pil3YkJiR6RwqhKNVMDGP95JJIHLNbHGofS1zA9/LA4WUN6zY5oGW1dLVhVFxyYnuIguNLuDItgCt9rg321b5pFuyA9TlFvr6hx24BrVfeGZwH0LTybHSwOr9BHIqZuc0NFfUc4x/JyDt3ahoKX6qxQP1VLmh+8dnBfou2tnYMsS+WG2RYuQpnn+9PL81v6nadrkRMdTCjA3IykXdjo0G7qRg9qFm7slbChL2jgLOvnsbQkp5HToCSwr2mvGyCnj8SfOmj8SoOqSdbGVsR/YGihpQT2tQ1iYPiLhsD85IB2/VmPXdD/Us5YwfNRB21Q4vPVh3XOIJ1hzZMgdvwwVmgDB3n1kUqV1WILLARZgVv/PADVg1gUmznMH570blbvnFJtgk7RArCTE5JfEvsh/ZNCbTQU0kXfneRP90ev8oMN8528g4VMz/lfFhcI+zKMTZMRTg"
 }
