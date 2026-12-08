@@ -1,8 +1,8 @@
 {
- "surum": "26.12.081454",
+ "surum": "26.12.081918",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Geciken işler ana sayfanın üstünde. Küpe okutunca tartım, sağlık ve satış seçenekleri. Geciken aşı, tahsilat ve ödeme hazır formla açılır. Telefon görünümü sadeleşti. İnternetsiz kayıt ve stok göstergesi düzeltmeleri.",
- "sha256": "1316325fe6695268dd9a2424162fc37ae07edfa57a58eee6d616b71fe2ac2eb8",
- "imza": "imiWel3mW2iF1lQp5SfYiOX0Gfd6jSE/GuH7NeF5jDBoBxKentq+vFQxPNTMm8QP7rvCp+6+6ZsniY37otC4h9aaQD5kbYs74ZO2Ls+HPXsJ1aFKt/OC/xHSb/vX/e+j/d8QRIRoEPFDzid1uqUgI3AybJmSpoLeJ3qiZLqWAtMxiwbsbZLNnPRnHf7tL2Pj3KvjoxR6AfuA7DpdGjs0b5JgVJDJ5CGYnCmbHEf1fiH8EYLP7x2wLmbP4OKSVyzABIxBUgmILYRsMZiZVXZMyapuNis+yln9Qb3OkozT4PlRZ/ODaJIuJZfNJUxVYVN4cN33cfe5kZNc/EXOu5ZERLTb2e0SN9itXhOOYgxW1LtlF9hIkNNbbRhc+yfJpl71LBg6CCFbam0AQbDTHHewcqksqImCEhy/A21M8UG94T6p1u8wGOh2XCIu6e5P8uEbv0qw4Bd5uw+AUnPbM7zvHTGPU+CxZw0Ecx72EBi/YXfZUtGQg2zfLzinCLXtqYPy"
+ "not": "Satışta ilaç arınma süresi satış tarihine göre sorulur. Parti satışında ağırlık adede göre güncellenir. Satış tutarı kuruşuyla hesaplanır.",
+ "sha256": "be635db649f3f03dbea0d5d93e1fa53de4728a99535c71691e63647445f751db",
+ "imza": "gDyhtCC/e++MLHPKXSmcCl0+ZiQe6m7//GB49onar9BpmDc4qxZ6PLky488c/zLmNoPt1G6HtSLmlD3nD+Jd7rmAWLmlknQmfsRBL4on/2L3catVxNodLQ3KZX0stlK+fKGFGnQ0nfcvcgwUD/L+jhSXvTsZZtNQQc7WIXNucdXMv5K1YoaWZKvbM/EE1v/p/567U8BhJEP5HSTGKDCFzx5HSbUjmh0gA0SsaP5FxCAAsuJk7l3ih2LV3ozVnZ3bmkK71jw2A5NP4koCyeUoj8cQmagkhtOE8xiv8/OATvfQLAF2H3/e0BVNRpPBiTMjxL2iNVAIkfzh9P9IXL/vpvV7os10wO8EMzvObEs21mnXx1TiQQ3IeamDwUdYu5aywtvzHhSDnKYBCdUJN/6RpdjXk2GKS3/zWUf+uKLVLx1jMQFYR6JCeuFIOGuYfsSZ69bbeYM03bDAn+v0LDVanYp67Laf2YRfQBlodF/PJ67hnne2P5pWxaUPtfWlE/GC"
 }
