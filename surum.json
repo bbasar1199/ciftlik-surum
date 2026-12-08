@@ -1,8 +1,8 @@
 {
- "surum": "26.12.081918",
+ "surum": "26.12.090116",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Satışta ilaç arınma süresi satış tarihine göre sorulur. Parti satışında ağırlık adede göre güncellenir. Satış tutarı kuruşuyla hesaplanır.",
- "sha256": "be635db649f3f03dbea0d5d93e1fa53de4728a99535c71691e63647445f751db",
- "imza": "gDyhtCC/e++MLHPKXSmcCl0+ZiQe6m7//GB49onar9BpmDc4qxZ6PLky488c/zLmNoPt1G6HtSLmlD3nD+Jd7rmAWLmlknQmfsRBL4on/2L3catVxNodLQ3KZX0stlK+fKGFGnQ0nfcvcgwUD/L+jhSXvTsZZtNQQc7WIXNucdXMv5K1YoaWZKvbM/EE1v/p/567U8BhJEP5HSTGKDCFzx5HSbUjmh0gA0SsaP5FxCAAsuJk7l3ih2LV3ozVnZ3bmkK71jw2A5NP4koCyeUoj8cQmagkhtOE8xiv8/OATvfQLAF2H3/e0BVNRpPBiTMjxL2iNVAIkfzh9P9IXL/vpvV7os10wO8EMzvObEs21mnXx1TiQQ3IeamDwUdYu5aywtvzHhSDnKYBCdUJN/6RpdjXk2GKS3/zWUf+uKLVLx1jMQFYR6JCeuFIOGuYfsSZ69bbeYM03bDAn+v0LDVanYp67Laf2YRfQBlodF/PJ67hnne2P5pWxaUPtfWlE/GC"
+ "not": "Ana Sayfa, kayıt ekranları, raporlar ve Ayarlar masaüstü ile telefon için yenilendi.",
+ "sha256": "785061f55c4f1ed61ad08b5bf701c35a30cedc0a0d3da6fbde0cc99328ddfa01",
+ "imza": "B/jzUEtMCDMZHudOiDlCW+/OuRQ/f5PKnI5MsipT8OtEK8XhiTJj4F5MpawpjxbNMqOwZevCbh3Iu6TW1NxuZCdDt51OsdRn3gonU0IzHcF/ebPm0fODCY/3xEIYvATcUgHigkqymmh4qDb5/u7453xkGaJt8iN+1WAfebenEQFbMltXDDfXGNKYUJJ8if5T90f4HblFO04BUQj2nUJdt/a137bQKUgLYgkbyW8boEqY9z56FB5WMm6TfU60bZn5az2bdjoIpLEHIPVdecYKcpD7D5SPvkbCBBA4Hr1jlY1Kpsnfa+HWaMlqg5grAKOvlMJSQ/Av/J1Ji+DreHlHX6DpgwIWJt3wBhc7UgMg0JbPZhMeGcDtT97nEbS4cOr3VXGYqllJDwKLBqj4ppvuf+QQC2PfKlLPBxwpMJ8vga3TGMf33fULdmhW9A3fabwLVk1hw/SAjX/u9nfFKixXk0q4wXJlIRU39W++fuk5wMDW5tiRZE9KRMtSZOe2Sz+k"
 }
