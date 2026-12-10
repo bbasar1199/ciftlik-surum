@@ -1,8 +1,8 @@
 {
- "surum": "26.12.090116",
+ "surum": "26.12.101248",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Ana Sayfa, kayıt ekranları, raporlar ve Ayarlar masaüstü ile telefon için yenilendi.",
- "sha256": "785061f55c4f1ed61ad08b5bf701c35a30cedc0a0d3da6fbde0cc99328ddfa01",
- "imza": "B/jzUEtMCDMZHudOiDlCW+/OuRQ/f5PKnI5MsipT8OtEK8XhiTJj4F5MpawpjxbNMqOwZevCbh3Iu6TW1NxuZCdDt51OsdRn3gonU0IzHcF/ebPm0fODCY/3xEIYvATcUgHigkqymmh4qDb5/u7453xkGaJt8iN+1WAfebenEQFbMltXDDfXGNKYUJJ8if5T90f4HblFO04BUQj2nUJdt/a137bQKUgLYgkbyW8boEqY9z56FB5WMm6TfU60bZn5az2bdjoIpLEHIPVdecYKcpD7D5SPvkbCBBA4Hr1jlY1Kpsnfa+HWaMlqg5grAKOvlMJSQ/Av/J1Ji+DreHlHX6DpgwIWJt3wBhc7UgMg0JbPZhMeGcDtT97nEbS4cOr3VXGYqllJDwKLBqj4ppvuf+QQC2PfKlLPBxwpMJ8vga3TGMf33fULdmhW9A3fabwLVk1hw/SAjX/u9nfFKixXk0q4wXJlIRU39W++fuk5wMDW5tiRZE9KRMtSZOe2Sz+k"
+ "not": "Takvim, vadesi geçenlere toplu hatırlatma, yem fiyat karşılaştırması ve Excel (.xlsx) dışa aktarma. Kasa durumu ve notlar kartları, yıl sonu özeti, hayvan listesinde fotoğraf. Koyu temada okunurluk ve yazdırma düzeltmeleri.",
+ "sha256": "c8f099489dd80c39f737e33c5c203fa3f13e502896c49cb912ae6f15b14cf605",
+ "imza": "KHqEXb1UwryFnLkSFdUn8vsT72uuvDNoGKFaA5zOjBQmJ8Z1tLQNZBhovkMeD2tvnKwbELep9GxbiLtoBmEx0MbxJil08B3pzcQSJ//vjPHIMCchh4r3HZzeho5i/UZlVUh6WGYZLdIA7jlNFOvLP3VtYr1Ik4r2+tg8dBPZ1TypQbJ+XgNCeTn5Amd4Eo6s6bTUNc8SUrZuSlT0yQkKLCJdZ3bvStK2ccArWdOMHFjsyRCrfQatABl2kpd+6SvFtSLhxqVr9m0G1KM8+i5j1tFtdgTXQLYQPjKuhn/pR8cBt+gRuSvMTXRmAGtA+W/eFIciBkcFwZiOnVXL2RnIgdmGJRj/WdKhvFpFptKbUGTRM/rCDIKKZs85tn98HkvmCpFu0Ul4wkKXxHBdmr2sBZPtcw8WGd147K61+YHnEUV7q18QPNlScnfJ4LEUMEn3NftqUpK26QlPbgmTCu69rCJujLkjzVV+9ALd7HT6B0C0Jzr6VYnvgEcRYaxpyf2h"
 }
