@@ -1,8 +1,8 @@
 {
- "surum": "26.12.101248",
+ "surum": "26.12.101337",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Takvim, vadesi geçenlere toplu hatırlatma, yem fiyat karşılaştırması ve Excel (.xlsx) dışa aktarma. Kasa durumu ve notlar kartları, yıl sonu özeti, hayvan listesinde fotoğraf. Koyu temada okunurluk ve yazdırma düzeltmeleri.",
- "sha256": "c8f099489dd80c39f737e33c5c203fa3f13e502896c49cb912ae6f15b14cf605",
- "imza": "KHqEXb1UwryFnLkSFdUn8vsT72uuvDNoGKFaA5zOjBQmJ8Z1tLQNZBhovkMeD2tvnKwbELep9GxbiLtoBmEx0MbxJil08B3pzcQSJ//vjPHIMCchh4r3HZzeho5i/UZlVUh6WGYZLdIA7jlNFOvLP3VtYr1Ik4r2+tg8dBPZ1TypQbJ+XgNCeTn5Amd4Eo6s6bTUNc8SUrZuSlT0yQkKLCJdZ3bvStK2ccArWdOMHFjsyRCrfQatABl2kpd+6SvFtSLhxqVr9m0G1KM8+i5j1tFtdgTXQLYQPjKuhn/pR8cBt+gRuSvMTXRmAGtA+W/eFIciBkcFwZiOnVXL2RnIgdmGJRj/WdKhvFpFptKbUGTRM/rCDIKKZs85tn98HkvmCpFu0Ul4wkKXxHBdmr2sBZPtcw8WGd147K61+YHnEUV7q18QPNlScnfJ4LEUMEn3NftqUpK26QlPbgmTCu69rCJujLkjzVV+9ALd7HT6B0C0Jzr6VYnvgEcRYaxpyf2h"
+ "not": "Satış zamanı, tarla ve kendi yemi, bütçe ve hedef, kondisyon/topallık, ilaç partisi ve son kullanma, işçi puantajı, kredi ve TARSİM taksitleri, sesle kayıt",
+ "sha256": "85c1227c5d9b0f7f7baf1401b5d827929d65713afe1023ccc2f92e3fad1f0a47",
+ "imza": "w7SG0JHmqLXLDQvqEJVqjomWZr24EEFvBwJLmpKoGVY5lsHXd/YMZlat2CzPDnRzAusSHFh0wst4Yn28ph/FqHwLwQ132nTsOgI1c3hliQoBYLztPOdgMr7J6cn4gaP2t1mdhTNybKsZ8eSYZl8UFBs/acyE5PGLq/l0VfitP8Y0fIcPH4A+7cAkZVXMiPYWZ2Gdf6iTngtIZTHSKh8bnP8sr/PBY4+p2MaNp9NsMbVVr7BRpUG846GqBf552GZ98V4kKwue/O4NZEKUa6+w7y/ZO9pZTeQfkgd55ZFs7bELDQ6/hzrAf6Mz5xNHdx5YJhADa+T/RY1m5zDyR7mbecvLAXGjje/BbsM4biW8TaHSlK8vueVXPvdsHGBkTTutBZLI6P5r/p/66duZ2vM8eJlJWjoHALUp9OEdLVST+7dL19QFd7MpYjIO6obw4VsAT02VjhDupgGyegvH7wEy6376BRV50jrT08ehdcVHZTYC+zqz+gJsruQp7Vllfy3f"
 }
