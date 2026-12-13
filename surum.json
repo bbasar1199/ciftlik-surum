@@ -1,8 +1,8 @@
 {
- "surum": "26.12.132230",
+ "surum": "26.12.140121",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Yapay zekâ (Bilge): Ctrl+K ile yazdığınız cümleden ekran önerir ve seçtiğiniz cümleyi öğrenir; Ayarlar > Yapay Zekâ",
- "sha256": "5aa53b0539790530e1671537340637641c49e3dabb53f4912b2f88419128763b",
- "imza": "QS+GV5NPfHFsUepI/jw5iKZZzjujkG+k8fkIMYIlhxt3hYTsOmmlwgeKubihAZHsenUkKLmGIOEf9VtQnWjX+FFtwhEKQKtxk7EwfQHf5APkNmePFbjagnjgdiUCvuwpWXqvJWnZ9xfLHkNSdD8cP0IuUaQh4OqVhQdqeEYp1e6slliFaExwHnrf7xFnZdFAa3uxdhe9jgS0+DdNLuQ3bFMBl9Jx9Qqg0Dv7JXOHuxL+xDLU9g8wEG7Ihh7XVIClDTeLJLOi/HO7UEnGWsoSs7f7aE49HGARs65XCB0VUVKYqrcS61AFW1zhPpqTqgl1ITyx1p2Mc65j5DdWGxDUkZLGmkZxnyZyY9W7Jjg4CQdRChzH3XAxuMHt9PXy31MrDn3JjIUu9BqkGqK3DPenaKpFKluaanjz5QZdNYFWicsBZIXQkPbs0s6iQ9kBqeXdqRkjmwDQW8ENpk9gQf461ydzceKwAImv9DwBG+LExfReDpDdm7H2S5w0l83hKoZm"
+ "not": "e-Belge görüntüleme güncel Edge sürümünde yeniden çalışır. Yapay zekâ cevap kartları, veri denetimi ve Akıllı raporlar.",
+ "sha256": "b2e7ae4dc2e4a7b1b6382a3b0f8add96e6e85a7a1d1b5391880c8addca78dff9",
+ "imza": "xPz+xI0MmWAjurwFFKexZnc2iS7K6PtcLXgS65YI2ykg4ZUazEtn1A4v99j1EwEr/k366A1oDN4L/bhPmBG3QTut6RaC/GSzWLwwfTJoZn88wxj7qfSRd7GOMdOQX/9lxU+/KVvnQJ3SZUGAjuY49UFoSGOe98pTCEXnXDTx9dCzcJJLmO3IXBl+k2a3WwNiJTceeHCJ8NektiB9UaxR30+uBIMcwVDtKuM0rynKSdKnFx5CaMyoJAi9mcoX1CmSNnDYCjOLX/VL6VFIMBK+10nPZ5JNK80TDG0Y081iEnRlXyxjvKvY4mgDEt+UeVeanb08L4riqqftgCDTR3DGiNqd6vOeS55RWHNylcY25k/kHsKefr1rSpFdvMuwf6EG78dvZtjFAZBOlT9yoxLYs5988kksykL1Xf0o+xEwvCjiMptV5kllbOiCTaYDWeZ5+LKef2ZNnKsSJAWVnRbbZIoAn2uwMvMeJXqgBOiswnKBmj2jXNWeanstd/770nJq"
 }

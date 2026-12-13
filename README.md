@@ -2,7 +2,7 @@
 
 Büyükbaş, küçükbaş ve kümes hayvanları için alım, gider, maliyet ve satış takip programı (Windows).
 
-**Güncel sürüm: 26.12.132230** — Yapay zekâ (Bilge): Ctrl+K ile yazdığınız cümleden ekran önerir ve seçtiğiniz cümleyi öğrenir; Ayarlar > Yapay Zekâ
+**Güncel sürüm: 26.12.140121** — e-Belge görüntüleme güncel Edge sürümünde yeniden çalışır. Yapay zekâ cevap kartları, veri denetimi ve Akıllı raporlar.
 
 [Kurulum dosyasını indir](https://github.com/bbasar1199/ciftlik-surum/raw/main/CiftlikDefteri-Kurulum.exe) — programı kullanmak için lisans kodu gerekir.
 
