@@ -1,8 +1,8 @@
 {
- "surum": "26.12.171249",
+ "surum": "26.12.171335",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Sade menü, telefonda büyük düğmeli Ahır modu, sadeleşen ana sayfa ve fotoğraflı hayvan kartları.",
- "sha256": "52a471aeb6eb63decc9c3d6835f5e4b42306378771eba279a5a580328c647e06",
- "imza": "ntQrIs5bvUPgZ42jAMorGEfKMEeD2T8kYGWIVLI1uSSzq7LAMTrsVO2FLhhZZbGWBeDlhCuT1ZhEmTMgSCv6g+etxZsDem3LCR1FkE9Ak4B6jbKIQ9uQhyVf0Dv0ce7UIV2txt8jFVSilQlXdX5OK0KqucEqrhUL27uGRbrT0gAC+ayn0q8+va6YiqMCDyN3+gDCMO5yAWPb6a6YX/1OUxsE5OdapyWjeUZq8yyVxw04uplcXBEwutfUYZimRebdgl/AWkZprcFCWAMKbxNJOWZRX7HobyhTbgjUNSGuYmC+Pu+G9Con9zG188qZuJTsTM73ZlS9Dh45VDPuTs4tnHINXlIV4iCiOS7OskVC6jcg537VpCZnsBYWax8oghKuzGa6QeNyt4S6yBHljWpHI7wuJippD2qYm/ZhknFQbmR1EXSHvTWnhMA3o7EPoVDyjBDmT26Pascd7Ga4MQUh8SgtsvLD2EKAAoOFVySUe4vugTCw8yOl04SL0UmS7zB9"
+ "not": "Giriş pencereleri kısaldı (az kullanılan alanlar Ayrıntılar altında). Cihaz başına Ahır moduyla açılış. Hayvan listesinden ve kartından tek dokunuşla fotoğraf.",
+ "sha256": "ae4e2aa90f143d28f8c97dd7346a7e7454e74ff46a7e8b07b57d576333433a27",
+ "imza": "CKXsnQSoOeMqPg0UNhthWr6uEtjED5uwruvf9l/d9cGf3JhJKt25fN9lr6DM9YMDJFsLbGUlzI23Pb+JX5hc7t+m9UFrw+GPaIYznd7mgq+9Z0i/OxFDyYbF6KdHGSQwU+V0avU1yQzBu06R42X+REWCY829HJD6qyukN1qVo43nH+JZHDw7DVQHfpJKXTvkol1CiTWNWpG+Ly9m35mnwbabcDYAdMyUvKEXFWaGUvEyzua6oOT0KOoXSm6yDE1e4Z+NMm2BVne9tWjeHaCNZ4H9n5uU24XyfsmeWlzzslJ7G5AFGOpCGjamjp4zvmkgwjnkIJMRvAeH3cBGhieCZzfDkTr52JnCMPRgNq0ipj2oWVmoxV9k2yPNgkb2wMnYW0stPhlI55ZfBodIhV3qksiiLiDPBHnJKIQQTCOvbV7m67D/T1deJl1GrnWJZfb8hCV0wgctW9FcXR/uoTYyoLNh6TjvGu55agc4jpl5OjyY7upQYPXz+gTf7r3X+fiU"
 }
