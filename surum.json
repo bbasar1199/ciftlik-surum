@@ -1,8 +1,8 @@
 {
- "surum": "26.12.170100",
+ "surum": "26.12.171249",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Görünüm yenilendi. Yeni kayıt penceresinde arama, gruplar ve son kullanılanlar; hayvan listesinde satırdan tartım, sağlık ve süt girişi; telefonda daha sade süzgeçler.",
- "sha256": "04c0698d2b1aadd7248f7010d620adad806d1827a17800549f79df3b82a856de",
- "imza": "XAfJcIZcuqEwzAb47V7558hFEJZWLH64KvfGxgkyAoj+RhMb/lA8aICGAH8B2hHBrACEWn+9+aW6TGyZdteBrMMbcneymGQpAoB7EaUkuubGejH8AKIreHfAamkBayhf4Qur7g96nUsxfVmi8ZZCUonQ0fQEpu9e2xVclueO+r/LmT7x8Y1Ha8Yy5A8248+InYPQgQ6Ck03S+W54rnLFCloo3GkrgYA2M9/crzrL7iwbKBnUshZMO2eQXOvO4LoYr6Fxl/a/7P3y43CA7gS4EKWoJghpHmAbaNieOzhncEfrkLdTDYFcyWXteOv/4lo4VzaDIDt+JpJUzt6mQV6v/JtrrYU91DXQxXz+O7pYlIRC/3r89MpAr1oO5Z0dyOazhadluBnT8xx1ahsMMjEjOT3LomX5Z7iLboQ6Z/zf/8ByGtOav8WjKbF5SMpvGac4y7sthn7kbtjIUUnn++g5byVnHMHQY5toaKWtOmnY4Tg8nxFJzkouymRYc9eYnk7x"
+ "not": "Sade menü, telefonda büyük düğmeli Ahır modu, sadeleşen ana sayfa ve fotoğraflı hayvan kartları.",
+ "sha256": "52a471aeb6eb63decc9c3d6835f5e4b42306378771eba279a5a580328c647e06",
+ "imza": "ntQrIs5bvUPgZ42jAMorGEfKMEeD2T8kYGWIVLI1uSSzq7LAMTrsVO2FLhhZZbGWBeDlhCuT1ZhEmTMgSCv6g+etxZsDem3LCR1FkE9Ak4B6jbKIQ9uQhyVf0Dv0ce7UIV2txt8jFVSilQlXdX5OK0KqucEqrhUL27uGRbrT0gAC+ayn0q8+va6YiqMCDyN3+gDCMO5yAWPb6a6YX/1OUxsE5OdapyWjeUZq8yyVxw04uplcXBEwutfUYZimRebdgl/AWkZprcFCWAMKbxNJOWZRX7HobyhTbgjUNSGuYmC+Pu+G9Con9zG188qZuJTsTM73ZlS9Dh45VDPuTs4tnHINXlIV4iCiOS7OskVC6jcg537VpCZnsBYWax8oghKuzGa6QeNyt4S6yBHljWpHI7wuJippD2qYm/ZhknFQbmR1EXSHvTWnhMA3o7EPoVDyjBDmT26Pascd7Ga4MQUh8SgtsvLD2EKAAoOFVySUe4vugTCw8yOl04SL0UmS7zB9"
 }
