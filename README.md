@@ -2,7 +2,7 @@
 
 Büyükbaş, küçükbaş ve kümes hayvanları için alım, gider, maliyet ve satış takip programı (Windows).
 
-**Güncel sürüm: 26.12.200047** — Kullanım kılavuzu programın içinde: menüde Sistem altında Kullanım kılavuzu.
+**Güncel sürüm: 26.12.200057** — Kullanım kılavuzu artık programın içinde, ekran görüntüleriyle sayfada okunuyor.
 
 [Kurulum dosyasını indir](https://github.com/bbasar1199/ciftlik-surum/raw/main/CiftlikDefteri-Kurulum.exe) — programı kullanmak için lisans kodu gerekir.
 

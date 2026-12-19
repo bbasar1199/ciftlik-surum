@@ -1,8 +1,8 @@
 {
- "surum": "26.12.200047",
+ "surum": "26.12.200057",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Kullanım kılavuzu programın içinde: menüde Sistem altında Kullanım kılavuzu.",
- "sha256": "f7b44e619fae39074ee62752c02bddbbe77f5c9e3f6345b5baf6269fce89ac54",
- "imza": "xbhS8Y4zf2M/CIwhoMFz2Dve28Gn/Lm1htL1iRT6APo09s6sVpuZez/KlMg24gCcu+EVE+dYWUbv608UZVUa8Q7BzsXsi9+m+bS9438ks5q6brecrR8mOsM+Fic6g8YxHYZ82kIa03P797UMXQwRjn+D5+J+6rWUSYddPreW9Z9NagJ8KjjOF6DpR9R9Qb1hyPe1cRzQe7leTLyxPg2iXh9oqT1WnG+Cr1QLRhJ2b7dN1vcbs2/XJnAniPnAO7bF5vLOraHl5pObszyhoEvLcWf+mPdS+0BRGnuwVdZ1I3bCtXykDYtpmw2Hm+s7cMiQhkqep7E06DFrielybupkzEN5+5lfWjXOJYxmWN/Y6pTTLBJIVFNvJ55+va56w/bjrtwXMVop1mJ5fbk7trb1H5MYXPFFAvPqHz2Rz1t8FLTdQ75/F4c0glYqx3fbklre0XuVoO1nnTc6JloZ3hC3J42FKEXPvL3efiICw1sV2O992VahAlT/o1kOk1ElHw1i"
+ "not": "Kullanım kılavuzu artık programın içinde, ekran görüntüleriyle sayfada okunuyor.",
+ "sha256": "a3a94bca1a14756f7aabb76f27992dacae354290b0c1bc4e1e0c5b65f8a56b8e",
+ "imza": "pvwt+A2bWAzh2RnMRpHWuVaV8L+IJK4FNvCXzzR/AJ2i5iSPq6gsi49ZZ5Ne8NPhknLvqCv7qW+HalvKv9mAKcFh01LVBp4pK7RTELP+EKZONPqvim4g2c3IO1mpU9vl9a99/XqXfkkCPqmYIG41Bw1Km3tim835RyfkEY/9jbiyi6hIlVyuAR7Wn1kN5f+mFGRzP7p+KYLJ6klyMWzCA5HWRg107TX5YLkmuK6Paf78Vqw7gXX7r3BqdbXjsJzVteRUorylm4X7XkauDZk4XayTqJkzWIBlhFloi1ExnTJOwY44cadK11LOUFYiQEOudoZ8DEAMzAeH/9fWskfvazxY7D+oJugwBCMHkT6QHAbzxiRuQd1rfZq/1EkgwTgQ6QJcenW+nQSgkw2odPQAEnjkAhy0+/24ktlFWKC99AbvF1l+wJZGlxCAjzo4UXefpjQHmSg2yxxbuseqfD3bf6lfw1kLL8Nf2KIDMYP8GEn0L9mB9HaBINbM1Q0UDdsh"
 }
