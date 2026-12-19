@@ -1,8 +1,8 @@
 {
- "surum": "26.12.171335",
+ "surum": "26.12.200047",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Giriş pencereleri kısaldı (az kullanılan alanlar Ayrıntılar altında). Cihaz başına Ahır moduyla açılış. Hayvan listesinden ve kartından tek dokunuşla fotoğraf.",
- "sha256": "ae4e2aa90f143d28f8c97dd7346a7e7454e74ff46a7e8b07b57d576333433a27",
- "imza": "CKXsnQSoOeMqPg0UNhthWr6uEtjED5uwruvf9l/d9cGf3JhJKt25fN9lr6DM9YMDJFsLbGUlzI23Pb+JX5hc7t+m9UFrw+GPaIYznd7mgq+9Z0i/OxFDyYbF6KdHGSQwU+V0avU1yQzBu06R42X+REWCY829HJD6qyukN1qVo43nH+JZHDw7DVQHfpJKXTvkol1CiTWNWpG+Ly9m35mnwbabcDYAdMyUvKEXFWaGUvEyzua6oOT0KOoXSm6yDE1e4Z+NMm2BVne9tWjeHaCNZ4H9n5uU24XyfsmeWlzzslJ7G5AFGOpCGjamjp4zvmkgwjnkIJMRvAeH3cBGhieCZzfDkTr52JnCMPRgNq0ipj2oWVmoxV9k2yPNgkb2wMnYW0stPhlI55ZfBodIhV3qksiiLiDPBHnJKIQQTCOvbV7m67D/T1deJl1GrnWJZfb8hCV0wgctW9FcXR/uoTYyoLNh6TjvGu55agc4jpl5OjyY7upQYPXz+gTf7r3X+fiU"
+ "not": "Kullanım kılavuzu programın içinde: menüde Sistem altında Kullanım kılavuzu.",
+ "sha256": "f7b44e619fae39074ee62752c02bddbbe77f5c9e3f6345b5baf6269fce89ac54",
+ "imza": "xbhS8Y4zf2M/CIwhoMFz2Dve28Gn/Lm1htL1iRT6APo09s6sVpuZez/KlMg24gCcu+EVE+dYWUbv608UZVUa8Q7BzsXsi9+m+bS9438ks5q6brecrR8mOsM+Fic6g8YxHYZ82kIa03P797UMXQwRjn+D5+J+6rWUSYddPreW9Z9NagJ8KjjOF6DpR9R9Qb1hyPe1cRzQe7leTLyxPg2iXh9oqT1WnG+Cr1QLRhJ2b7dN1vcbs2/XJnAniPnAO7bF5vLOraHl5pObszyhoEvLcWf+mPdS+0BRGnuwVdZ1I3bCtXykDYtpmw2Hm+s7cMiQhkqep7E06DFrielybupkzEN5+5lfWjXOJYxmWN/Y6pTTLBJIVFNvJ55+va56w/bjrtwXMVop1mJ5fbk7trb1H5MYXPFFAvPqHz2Rz1t8FLTdQ75/F4c0glYqx3fbklre0XuVoO1nnTc6JloZ3hC3J42FKEXPvL3efiICw1sV2O992VahAlT/o1kOk1ElHw1i"
 }
