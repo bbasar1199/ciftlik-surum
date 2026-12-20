@@ -1,8 +1,8 @@
 {
- "surum": "26.12.200057",
+ "surum": "26.12.200742",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Kullanım kılavuzu artık programın içinde, ekran görüntüleriyle sayfada okunuyor.",
- "sha256": "a3a94bca1a14756f7aabb76f27992dacae354290b0c1bc4e1e0c5b65f8a56b8e",
- "imza": "pvwt+A2bWAzh2RnMRpHWuVaV8L+IJK4FNvCXzzR/AJ2i5iSPq6gsi49ZZ5Ne8NPhknLvqCv7qW+HalvKv9mAKcFh01LVBp4pK7RTELP+EKZONPqvim4g2c3IO1mpU9vl9a99/XqXfkkCPqmYIG41Bw1Km3tim835RyfkEY/9jbiyi6hIlVyuAR7Wn1kN5f+mFGRzP7p+KYLJ6klyMWzCA5HWRg107TX5YLkmuK6Paf78Vqw7gXX7r3BqdbXjsJzVteRUorylm4X7XkauDZk4XayTqJkzWIBlhFloi1ExnTJOwY44cadK11LOUFYiQEOudoZ8DEAMzAeH/9fWskfvazxY7D+oJugwBCMHkT6QHAbzxiRuQd1rfZq/1EkgwTgQ6QJcenW+nQSgkw2odPQAEnjkAhy0+/24ktlFWKC99AbvF1l+wJZGlxCAjzo4UXefpjQHmSg2yxxbuseqfD3bf6lfw1kLL8Nf2KIDMYP8GEn0L9mB9HaBINbM1Q0UDdsh"
+ "not": "Program penceresi kapatılınca 'arka planda çalışsın mı' sorusu artık hemen geliyor.",
+ "sha256": "5a946af42a9d802e53108812c7d2e00d409c1d062bdff29783d03ab6d7490352",
+ "imza": "UJfuCpOerev7B+ZXSyIf8euLTi88tIQsRGNpkw68/gFPTe763HQUesS9gjR9NPWGDAmpo+gOq8UsIb/OW6xKl4Licxsnwo9FqbjhTuF8jEoUPBmS166V6f/L8NqIZX+AWel332QoMULn/1voFa9uVAvefq3Nn+ocvZ9+WK2AtV0/UaQ+jk15EHAGIoH4KoUtk5w5p932Rb/WI9J/DhTOj9zvsz5YOuXF9E3F2VN59oZxA6jSmDz945LdyF3e0iuCklvXyWcyBbqFHdvv9rHWTOPoqMg+hhAlwFh+ncYTw+wqLDowOeAUVYcjncrsYMFxGIS0fnT9+J25iB+3VnReZa+rVhLNNLB0uB1eroL8Tkx+v6O3YTPZ5pfqlbJ5Hro1u/wBb8AwPFVQ8EWWa+RwlX5fD3S/owjf6oHqdcQWcOqLsLyGjljTs1mcmGCxID/5M/E4tmE/IktEUPbeMlFl2Owo17f0Enc0BKovN1Y+QJs5DvLBfxGWrIqGsbecqHBP"
 }
