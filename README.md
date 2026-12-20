@@ -2,7 +2,7 @@
 
 Büyükbaş, küçükbaş ve kümes hayvanları için alım, gider, maliyet ve satış takip programı (Windows).
 
-**Güncel sürüm: 26.12.202353** — Kılavuza Yem fiyatları ve HAYBİS bildirim hatırlatması bölümleri eklendi.
+**Güncel sürüm: 26.12.210010** — Kullanım kılavuzunun PDF'i yenilendi (Yem fiyatları ve HAYBİS bölümleri dahil).
 
 [Kurulum dosyasını indir](https://github.com/bbasar1199/ciftlik-surum/raw/main/CiftlikDefteri-Kurulum.exe) — programı kullanmak için lisans kodu gerekir.
 
