@@ -1,8 +1,8 @@
 {
- "surum": "26.12.202328",
+ "surum": "26.12.202353",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Telefona al (yalnız bakma), güvenli adres karekodu, PIN ver düğmesi düzeltmesi, güncel kullanım kılavuzu",
- "sha256": "6d0b98b2686e77929debc538fbb369275f9b3c444493199589d2c5a82318cdfb",
- "imza": "NM1LkPI7Gjn3tJzUyXJm5x9xdJcjPQ9iEl742nDbpANYJjQTE8YEEGpjjo0nSQNZwP8gKiv1JMM7s0MV3GEe7qDbJJyJALqAcK7Cov0Ox+o8ZaBk39wPGpOkivfiqAyheoEnyQqZEyAFX2XExo7lOTD9hPXZ8cETqHwYbKjNyfBVkgGJF8YhFMFjjx50oD5Ra38ExJ5XTRGOklu2E4rYuInnOec0GVJVVwKUBjjemvBLJDIp80d0iLPpJAmQ4NyRjROduloxOZECkpbZ+kZJu+55oyWtayGJE9CmzDyzTQLGTdwFVUUsxN5QPgXwxYZiAUy8THiVElIWU7I5sQkgzMe1jUiY5QXWEL3vZylrshL+VyZPvYwLuT0si2UnhKkgiv8aF5Vgfz5t22JctAfZmNBJ+DGAjB09y9ZvkDmW1yDhI02VKeMGZIv74gIQgyAWhZKu7tCbSpebMmoTlY0oiVMJKfTMYEo/FjxOH8uIJfNKEVnnu1vHuhXumJSmSyUn"
+ "not": "Kılavuza Yem fiyatları ve HAYBİS bildirim hatırlatması bölümleri eklendi.",
+ "sha256": "8821cb5634013bc80632845c4eaeb76c0d4fe7a3a5e906c9aa3851eadd911296",
+ "imza": "SW27pS5FExuyoKG6yb+3A+rp+TM2g11uJswKVlhI2j7dSzgmQKO5F5pPlsEfT98lVhiKWecgfci6MkkG7QfzEPr5s4ngKmZzR97DKsJmN04BaQo44FLeQNhV4gYHBSiw7sLn6Nc5TpBV1aRbg3L+C9hfcV2Eh72LKsgfVCxkCgzqIfkasUGsq/xyXN+kXxxaogvaGoMDrP0yBka5qsGWNLzI0UGxEsfh0tX8Ii/fDq3zj/Q/k7WBCWlxerx2SsD5x1v8qLOoVooIGYF0kD1cqYL79ScgoNHD7QRc9aSWtufq5yva1iXqkkoRc7KgHITqnhsZlgpdRuPbtNt7vHVNhqEfFVutooWBmYGoWxtipCe7dsEVs/PAnChhBB83dTzoUNbl02QDY9wxk67XsHkw4CV2gLGLIebPY28B3xQnPz8j6LyManhljfbXlZCQ4p+ayDooYtJMig00CGi6FyCafmLwse1p4CrlUKT4wl08CQpCIAbJmEJgS5gwKZJ5VnSy"
 }
