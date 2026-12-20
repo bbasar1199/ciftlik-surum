@@ -1,8 +1,8 @@
 {
- "surum": "26.12.200742",
+ "surum": "26.12.200754",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Program penceresi kapatılınca 'arka planda çalışsın mı' sorusu artık hemen geliyor.",
- "sha256": "5a946af42a9d802e53108812c7d2e00d409c1d062bdff29783d03ab6d7490352",
- "imza": "UJfuCpOerev7B+ZXSyIf8euLTi88tIQsRGNpkw68/gFPTe763HQUesS9gjR9NPWGDAmpo+gOq8UsIb/OW6xKl4Licxsnwo9FqbjhTuF8jEoUPBmS166V6f/L8NqIZX+AWel332QoMULn/1voFa9uVAvefq3Nn+ocvZ9+WK2AtV0/UaQ+jk15EHAGIoH4KoUtk5w5p932Rb/WI9J/DhTOj9zvsz5YOuXF9E3F2VN59oZxA6jSmDz945LdyF3e0iuCklvXyWcyBbqFHdvv9rHWTOPoqMg+hhAlwFh+ncYTw+wqLDowOeAUVYcjncrsYMFxGIS0fnT9+J25iB+3VnReZa+rVhLNNLB0uB1eroL8Tkx+v6O3YTPZ5pfqlbJ5Hro1u/wBb8AwPFVQ8EWWa+RwlX5fD3S/owjf6oHqdcQWcOqLsLyGjljTs1mcmGCxID/5M/E4tmE/IktEUPbeMlFl2Owo17f0Enc0BKovN1Y+QJs5DvLBfxGWrIqGsbecqHBP"
+ "not": "Kapanış sorusu yenilendi: renkli başlık ve simgeli düğmeler; pencere kapanınca hemen geliyor.",
+ "sha256": "491a8b15a7584c3ab5fe973add443cb4ce136d88ce399182a9a805009f30db9a",
+ "imza": "CKLux8foJmZ5y4khCTeT3Ajjcc0EI4+GHL16PSievksp8WYcGey1JINdBDzigomUEL1svdi0DE4Xd9bbEk2McEC5Gbgo6ZJ75nSadKGILE1SkHsXldQRoRzMRqjxWo2WAfNsdNSlFj0HF2W6rZhCUgdFeYUGCO1DcLzu8FAy5MEqtkndqI1R50o6+B8dB5G2D6jDAZGsmUg02lW/lKudfOWiyHdw6oJLSJbv6QBdvMqN98h+t26nK2E2PcqM28oJ8szsWOMs21+enZBPXVRcnO38A9ZNeZC0R3/ImS3FZB5u4ykG1lFqOrolGgPfUt1XuFWMpWDuukAuJfZ7no65OVIA7P+DdWhFEYHfqUOyLVhk+icwTqAXbQAu3hvkkYhwlDxFxkklXjX+cwHHuvisBiEDrB1t4s/NKU4sjeygkfsDh10rtzvCAtj2sogq0Ms9Z9ujWJ+JSCCr8+mnZKxX+1blLHeljOQ68J3rZ9MMhrByJV/XmfvChuNbsX9qUo+h"
 }
