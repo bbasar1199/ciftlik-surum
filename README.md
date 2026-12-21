@@ -2,7 +2,7 @@
 
 Büyükbaş, küçükbaş ve kümes hayvanları için alım, gider, maliyet ve satış takip programı (Windows).
 
-**Güncel sürüm: 26.12.210916** — Telefona Al: çevrimdışı kopya artık 180 gün geçerli; kılavuz ve PDF güncellendi.
+**Güncel sürüm: 26.12.211431** — Telefonda bağlantı çerçevesi: Tailscale'den canlı bağlıyken mavi, çevrimdışı kopyada kırmızı; yerel ağda değişmez.
 
 [Kurulum dosyasını indir](https://github.com/bbasar1199/ciftlik-surum/raw/main/CiftlikDefteri-Kurulum.exe) — programı kullanmak için lisans kodu gerekir.
 

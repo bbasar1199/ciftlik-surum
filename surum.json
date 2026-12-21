@@ -1,8 +1,8 @@
 {
- "surum": "26.12.210916",
+ "surum": "26.12.211431",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Telefona Al: çevrimdışı kopya artık 180 gün geçerli; kılavuz ve PDF güncellendi.",
- "sha256": "31bfde09bf29297369b8c9c09fc22f41b1b3eae6234ba6bf6126d31f65f53e6f",
- "imza": "01l1ayNarWpUqFHbGbg9TDQVNXiNkVy8yCXOrXt74bRvGBgTPYZ3gl2MRzr/lvEyB1d7l0obT08nGvAizpgdaWkTRYUtqS6o6VfOsA+Ktx9uPjyucz/evO2u7GYdyx/12vdEuyquKMAlb24wOgfKeiCtunxtCIL3Ga/jSc1VnNI031ysA49gRPq6fvnFy3FnPwfTNIBcPM5X72Clmq037Bpk3RncnMMSqC4uHTRXWfWjDdv5KroxKzjV3fQsfoNks8zeXVKLheF6HJ4itQB3S4frHEGKmGd3EBl6K7bd9v3LDrlgp71E0Axy3cudaxhdhqsGYhQ4+fTWH2rzpUdjvCsC+N+eEe5zOu5VX4Geat8cKeB6VMM+DbSx5hd8VsFJIEnRTQkwoJEV5Kj61vtQ9r7jf9lyby5UHseNV8lZP4kepDUhXC74sHOR3ZZxTUHbGMi1UiTPE1RS/YCRiuCW+R9AgLYCfzS8zs4Ic2Dawtw2hzSvrm8jx6rc7jPsuyAH"
+ "not": "Telefonda bağlantı çerçevesi: Tailscale'den canlı bağlıyken mavi, çevrimdışı kopyada kırmızı; yerel ağda değişmez.",
+ "sha256": "e7c722b92c149ce48385bf77cccbccfaedd9c9b2fa96830415e3bcbe92fbf84e",
+ "imza": "1FiX154WmX8NsUhIop/VYuXFTuNxespBrigj6Nmq8L417K7Pdyb8Iap4yj1Zk7rlYvF8lJe/XbQqGnGTeBAjE4F/CmEIQdCsa6TllnFYtYsRMvef4osrt3YMmVxSQwR4cYUitl27oyDIt85z3uF5sBUrO6GrZqa2hJBKMtOz1v0efjhZ+HlNUqSP+HeppeCVkM7OnfvWnE/JVR+4c9IeoH5sTPlxCtdKZU0Yzs3y60wjOOj3HYDNSJob8TiFJdvjwJkd3QwqHqm3uJbL7uSxoouj8cmZlQ4POMQXtS/otwC2UtIXes4AWmaOMQJAUr6lkKp8m8f9R55YD25y4pxUTB9Qz2OoTomu5r7x3uslTY2prGntt1db/eek75GqgdFtE1UU1FZT2jot0YXhPO5A14lygYrZuheHxZk/IzB6AaeCtVMGkUQR9+jzbverT+0LxZvgxRFt7vEcLSq7SltXmSVVhOLTdrlVqIX01ik2DzNA0VOlayNb40GILi6YwtNm"
 }
