@@ -1,8 +1,8 @@
 {
- "surum": "26.12.222304",
+ "surum": "26.12.222311",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Pencere başlığı rengi varsayılan açık yeşil; Ayarlar > Menü ve Pencere Rengi'nden Windows varsayılanı, tema rengi ya da özel renk seçilebilir.",
- "sha256": "07f93be00a273d177df9a688dc00c47fb8f3f5ece20b85b07fb8758e51ffdccd",
- "imza": "Qp+kHmW6yHzII6nJB0eLt6P6E69m7LPqOEsvYQPe7Zf8sJL7kKdOhbDPOUHNLyjyzYw40TJhQyHwPGORzI3KrqAcK9UWXfHstm6EsLnv2/1Uo+6Lxi1yfa25By6hsVlT9916zXScBL5bFgBu3gvSH5I4hgB8Y3VV7x6i6VM5T9mAC1jYyxl5WjKsmsxf4ftg/D26j6WpWoZSbybIS+zgNSzUM7dsYhI+NChJQoGlcIPXFeDhbSk/+WVfFn+fc5vQxiDJuJSorNQOCi06CLyrZ4lkUXKgIomvLnUPqOZVvOoUKqM7SFkfyxt7YjPr+GeE5DPcBeAe6tZs+4jyEKa0iIy92RvUExFrPUdZtjukLjQffpenomBJrnaSaC0pCe+NJRC2lZYuf6T9MxDyMRViq18uGWvhcPs6537JiCpPQEHwut+EdJrIt6sw3ug90xrZSrlq3aOQzoCpleFH+O6QGaZRwsAL44AzaJt/zBursJxTGSO5Zu8pJnu01DsR9xZy"
+ "not": "Kılavuz: telefondaki bağlantı çerçevesi ve pencere başlığı rengi bölümleri eklendi, PDF yenilendi.",
+ "sha256": "1ed2e806b86d4a70cab876dfa0cb1478a93947c9e523ae5d19f5e816c544a22b",
+ "imza": "uewBWxtQz0LvFv1sSuanvbV8xpItv2IlXqd/KAzwlJ7JehdqUkv+zyu0KzbJXI9P08LGb0krJW1XeV9N+TZI45K+8EohIJCn0r8bcR9tD7gHYU/J14kQmmSDdSkxCLMU+gD4TBPVBKl3RLSMIoNuq0GfawijZgy23gH5kaRjeSm9P47/04rkno/gNFhVLzPmUGAUje4jeG/UCVVtU5cUPrlNPnZBJyxeWeG2p27wKEOG8va6XyOTaFf4oBPZKKyHVdMk0B3tcN60+Owa/iEAFQ0VSy3ABuwCCp01twJT53A+qrtK3T75+C6tgez0mSEmImLcDljiA3qdq8s57JZKxaz0OavLSobwXBs5IRyvBpZsFQtLGFgf2Yz77O1vAxEhIelA2y9paSdzQoYnIDc7VNiYx2nRkLS+aMBk6VNQG8s31tSDuN60PPBxF0aE7bjVuZ4+E69comXpSM7yqgMwcaoHh5jGXN9o/yuOu0z6Eqkki3AhB1nlNnaDNOLyUmbM"
 }
