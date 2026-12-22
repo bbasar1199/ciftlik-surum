@@ -1,8 +1,8 @@
 {
- "surum": "26.12.221941",
+ "surum": "26.12.222008",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Codex incelemesinden form düzeltmeleri: Alt+Enter satır başı, F4 tekrar engeli, güncelleme ve kurulum metinleri",
- "sha256": "14e2fdbc62fe2c0f46e7145ccd12c07fc5bba3e0401a940ce950dd0b9325ee3c",
- "imza": "t6Cp9SvgvDK+cNs2jKmbNom76jtFszMRPRkRrT67envEpSiJQmMB9P5TnVRbjYsUqjHaVr4WHOAsH0BKEWISggAaIyODrUemL5pivA27521siYUxKtU7QENMiUreK4YntstKkNr/IrIQs0kRFUGOVGZyJDvVVuaSEcUXTGr3raQkkiJ0i/iVwd3uEQy8LTtmPkI4/a+wfJiFu9PJKZUlD2PtcKWvNgJVhH3DA/cNy1FjzoB6WU/i5pAnVmdV50du+x8CqDcmEakWCz5UCowbEay1w3wNO5aYeYrHVjsAExjJiXHBfGMPC4RZY1OiG5BRtqdBsuTnEWQ5CyiqYF5aHftn+v2Ya85TT82Eob0AXkInSJUHCh6aQHxYD8RgjWzf9WxU+sT/ml+oKA1J7hw7X2YdJnTjacLwIu0UI1Bwp+B125XzQP8Vxvp1eq+e8l/rmjXvFCpSMPRKPsoBaXbZLPbbUdHKcQtWOViizNG6nc/Q7ceia6y8FbMr2YE7p/EA"
+ "not": "Yarım kalan form taslağı kurtarma, ? kısayol kartı, sayfa içi alanlar renkli çerçeve",
+ "sha256": "593d59c1761049f74fe72e5f52cffa37785fba066147da7beb3fbc9fbf40a8d4",
+ "imza": "C0ufNuhn6aycl6i8tR4rieo+toZIQhPNtA8/J2cQR75FCGwd28dVRY7MNNgDHyF7n2/FR+aeKkP/CbTJL56stJDE17Tr+I1GUGyD1rojg5eJGyFWMWhpc5uAOJKdRD66kETqIs6kdPysJpaSJqAEexOvjhXRMf4xNqhJG+Rkz+Pt83L8IQufbjMRWreEuMqtrpafxpqQtu7yEjlVWMXinSdTgBaFxXMis55BrqIvBNLgnba9k5iRXljzuwHLID1YasImsaFaDANFX6ESlg8nH0cvp6omRcCBK7+lsn5gCWMrk2A8e/Ndc2P6dmhLXw2XGeFz6S93Mdyv+tcr4URu+0qSmx1d3pGqxuTOUApSVdgPBvEvGB9kYbsOVhIEd9nQRfYKf+fkoHWmZkEl6ZYwzUi1M2orCfnpY6jwtUnDCS2zf5mZ7WdFUqC7poOW6RDWjkXCweN3e83KO7blFghX/+6s1TQHjCz9uFMxWz3GjNI7HWSZuVg+fKCeK9zQIMD7"
 }
