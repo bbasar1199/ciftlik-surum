@@ -1,8 +1,8 @@
 {
- "surum": "26.12.221902",
+ "surum": "26.12.221941",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Giriş formları Çırçır düzeninde: renkli alanlar, Enter / Shift+Enter / F2 / F4 tuşları, + Yeni cari düğmesi",
- "sha256": "3105a76664b4f955cc23237530dca6594a6a05aa28a46ab9441f677399ca742f",
- "imza": "WyvOI8ui73x59C8gNJWvQurjy5fwaq5jiWFDxczTMd2bux/sDrCbhxIM9gFBVJBw66ZrQ5hYMljDa+PuwDDaAA8ijlvyjlGVDzL55SEuzIM47VbHprAWWuZ3ADUmivJa3VzElYPkN6ylZW3eU/tnHMfmDIeQ+0GIUeJNSuM5X1O7TUH05RVQUCLItOpgmUe9aWc9ZV0jreo4hnTGU/ign8g0X+qbjS2crrT2jIYhPqmihBy+Zjn65IEuGJk5hOiUvHXgzsa6eiAqnDbDJh159c714Uf8HcVvJUyKz/TvVqP6Nin07b9AqyQasOXHRd9CNXGUTbtJrO8/gNDniXFsgahU+xfNJGNIfpSwxZS/ZKC0YFAu257pe1IvISvH4fVapfFJTMRTgarRVHw1wUDbfl/lnKSFjWiHbL0dez8rJ1druhN4fri78akug1QJCQ3AhU6XykRfEKtia52OEeGRgFNRs69sfoYGF4RebuQnI1+V2anqlOwJ0uGADQd70hBn"
+ "not": "Codex incelemesinden form düzeltmeleri: Alt+Enter satır başı, F4 tekrar engeli, güncelleme ve kurulum metinleri",
+ "sha256": "14e2fdbc62fe2c0f46e7145ccd12c07fc5bba3e0401a940ce950dd0b9325ee3c",
+ "imza": "t6Cp9SvgvDK+cNs2jKmbNom76jtFszMRPRkRrT67envEpSiJQmMB9P5TnVRbjYsUqjHaVr4WHOAsH0BKEWISggAaIyODrUemL5pivA27521siYUxKtU7QENMiUreK4YntstKkNr/IrIQs0kRFUGOVGZyJDvVVuaSEcUXTGr3raQkkiJ0i/iVwd3uEQy8LTtmPkI4/a+wfJiFu9PJKZUlD2PtcKWvNgJVhH3DA/cNy1FjzoB6WU/i5pAnVmdV50du+x8CqDcmEakWCz5UCowbEay1w3wNO5aYeYrHVjsAExjJiXHBfGMPC4RZY1OiG5BRtqdBsuTnEWQ5CyiqYF5aHftn+v2Ya85TT82Eob0AXkInSJUHCh6aQHxYD8RgjWzf9WxU+sT/ml+oKA1J7hw7X2YdJnTjacLwIu0UI1Bwp+B125XzQP8Vxvp1eq+e8l/rmjXvFCpSMPRKPsoBaXbZLPbbUdHKcQtWOViizNG6nc/Q7ceia6y8FbMr2YE7p/EA"
 }
