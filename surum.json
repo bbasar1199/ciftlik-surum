@@ -1,8 +1,8 @@
 {
- "surum": "26.12.222147",
+ "surum": "26.12.222240",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Kılavuz güncellendi",
- "sha256": "804ee2d6bc85bd5c809cc14739eb33a62045eee3682b7e34b8a719f81f396b71",
- "imza": "zubObAGDbCv0dG88155YglI/6qJ1xLBZEq3WIR0ZagsWZLpQH2reLTCgh3tQjn754PVdkbGos3sOOS3d789LDlNCebgLAie6tOCMCg7tK7LkSMGVXgoEDuBZU2S7k3on/a+Zdt9iNauArqHieUrTPuSZSTNuK8JnjflbbYx762Vic1QMN4KnmoutOynqQZP8oHKS7wiWKyuH2y484PouFGFBbcgSU88Baxmcp0WHXddt114zQPy6NQuBWvLVmJHS6IihEq/tJ1V/AprSGTmW+n7WBJc+SynVxbMir+hoc3gKgBMMCqPSW3sXatuPKVBcmJWmvnpv9GiCBHo8gd3JPJb01qA43Yt1RMlg36Vjqvrn1wx/dLqk30wWpSoklzazra8Ijy8+oXtw4330uYmhtmAr/8D1OGkVM/q47gj72e9SFwZmC1nyoRT50NAaM3vzF2BXltudTO+qcrGW8jnCt2xFQRD3LU7iTb+TljKSTHUl1Vv4QxA+ESooyKwHbNHh"
+ "not": "Telefonda bağlantı çerçevesi artık tüm ekranı saran ince mavi (Tailscale canlı) / kırmızı (çevrimdışı kopya) çerçeve; ayrıca form renkleri, tuşlar ve taslak kurtarma güncellemeleri.",
+ "sha256": "9df7aa8648ea74e37584505ef0da44cf98a1bbb9371d1fbec4d855b8e874825f",
+ "imza": "g8d0TlhcfEq8n4m2YvdBb24Qr9tQONCNy+d9NjvM8FSfsSL3AcVtS2awNBsOIYYUMLIi4g9R22haCjy/GAB/bVXWaunq98KqF679Bw3vjPHpZ+im/137aqC7QzbPCSaxuw5h4xLsIj6InijqtEz7BDefu8fklGaDj7Zgr8+dILEcxyf/dyMuovQsNi1Jjz2UKxUaFGpLNBfjufRk90YJqgigMQgsyeylT8Slb7ds0Chv5LSPcOQ3G4B4krd4J/2QvA4xZcBY3BYPZNxB5lf6ygRalMv0q9Oqyi9R32Ge+4/+Yno9EC+fPH/W1RwQ7T1KBwJUa+2TO+cIw5L9qBMbD5/7bTQ+ZAroUjx3QCuogXCQXSNDjTjDftvuJ5k9rfgJjeuNfyKS56x8ddLPkyyd1Fz1OqDHjAO4rZRz4rU8zojHX29vVlTNIxcYB32lVaJHWcKO0h9JdV+8LBmKjji6e3at3JnNxwwgxaY7/4sPbUune3Qga0x8VhmHON2HVQPp"
 }
