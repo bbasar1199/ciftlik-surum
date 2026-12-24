@@ -1,8 +1,8 @@
 {
- "surum": "26.12.241250",
+ "surum": "26.12.241857",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Telefonda internetsiz taslak (tartım, aşı/sağlık, gider), sunucuya ulaşılamıyor şeridi, telefon bildirimi kilit ekranında yalnız sayı ve tür",
- "sha256": "561fcf5081e3f0c31aa1ea47994ca295a0f9e18582c5709b6d9e3b8623139dba",
- "imza": "ORsGtxajsfdPA0EKMYpMXGYENKAI5xmdzRro7wKRr+NF3woYojCSVaGLetflAOMWq+nfBX5PhfcU7l1IJgCqPi6qKV5VuwXclpyX8h53xuI996IUWszG8I7oeo5W0nDTjpWn+rVkoOwiuRVqpsszlpBkUJOcP/UllyWHD6ppLwPHJi0M1nkue+W4lMVMeElBmwJb5q9PonmCoEFgEYn08zrCeyIOpWqUmm8P/fvAxvb3Az7GURSAUZ/O+ZPT6aaozxiqrQa5rEzr/m++jdjLDN6xYKbUOSWmTdj4U5CaTXEJkYc1v0zgXsYLL1AJAcLyWo+jVivEeZICxFfCMNRnMEDmR1gsDzLCL9r1IbVqlHNcdVAup4gYEVOFm7gT3XpdmGe+bAJkrH1++v+/0ZcedRxZFa86jXtx5D31zqbkYh4zgJNG1AWnAcRx+skO7PHxDmcBYIMR0IhXpWUsu6l0uaU0rvQu5yw+j8W8eexy4roO0ayDEvzGY67Dn8ALIsGv"
+ "not": "PIN deneme sınırı artık her cihaz için ayrı: bir telefondaki hatalı denemeler bilgisayarı ve diğer telefonları kilitlemez.",
+ "sha256": "43330436a4dcee6861fd1e49ca57d7b8617ba44dd196454b5b9e2093fc18e82c",
+ "imza": "bw62dhjqbcdF6qtOBicCSfLI6WXCquKkJZroYrl0fJ7/G1trrlD+MKznmc5fGVqs25yZuBA1kUpjNtrNS8gc121GWFkAyj2Wvvz2NOE74mDZ3yjavRG2X4i1EDnfvzvfitlDXOpZ9BziBbBL4xBAwz0d/Olc3+7P85VQqF3RsPxP3m28QfNEAPdv7R4JdbW08bT7a3iDkO8zFctR7GH62UKrBQubs/tGYlyE0RwEsBYv5nKHcZpeJyuG2Le/cgpqzxt990J2uPgTdCoBQgHqEmVr1X7AD8IoyHXJ2bWa59wQZSs9vnW85TMY6IjGqeqzjFlT4YsKenfBgXMKqBFg1D5XtZZoMqNFuWBFQ/MCYLNgaq7ju0LbFMPzMGOHOKqxVMX1TV1LRZqTP2a1r2iz/wV2U2veTCQY37pP6tXic7fb0g0eBhFjCt4UaMEaGaaaHjTjvHrj/9r9bJ8H2Hjb5DMwA9HeLZ3TIBNjIxnRjT0sweALOVphWnXn2gD+Z6XH"
 }
