@@ -1,8 +1,8 @@
 {
- "surum": "26.12.241207",
+ "surum": "26.12.241250",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Kılavuz güncellendi",
- "sha256": "15c2326f47b42764bf1a1ad0c00f06516c7711b2a79f11358c6faa7d4e8f3682",
- "imza": "pj3JDM6tXJ07NES3hfxMZ8CKk530PfeMOaXNXhRdVTYqyanktmwFQgQkZnq4n+CKWbSKpNrDBz4BuV6CvDgssbobR7wavXy3/pe0Tjm3awtAsQj4xgauho78QbPCJiHLI1JsdeCUFpfytq7FyNOSsXVwcsFVyUm90cniziGsiaH7Dn6aMPUycNtus6T/iqetuQtC9RlpRY/SmUau3prLYYz13JG6tuT+Egy9xhTDdcydNsciV/e9PjPIEA/hojWIU6XLXoJ7U1AYSAtJTGcG+oCpSoUgHYza93/c1eKogQ9ubHeG4yAuBjI7x1rBBYKzI2uqiuTL1JDAI05l0uEBY/FC1Sd/UEN6ad88OZOx5b83BewvLJKlpfoCo1fn4+WiAD333SDrKbxS3hO1h9BQYf7DEEb6UpoHsKD9cOsc0/tB3l1OE61HqQxiP3ZPrgFjPmjBsw6pphyrLF1zXfOGT2l7pK5ShXCXr1Vs7jwbQDdQRjFyNvyU7fxsgnUdiMmx"
+ "not": "Telefonda internetsiz taslak (tartım, aşı/sağlık, gider), sunucuya ulaşılamıyor şeridi, telefon bildirimi kilit ekranında yalnız sayı ve tür",
+ "sha256": "561fcf5081e3f0c31aa1ea47994ca295a0f9e18582c5709b6d9e3b8623139dba",
+ "imza": "ORsGtxajsfdPA0EKMYpMXGYENKAI5xmdzRro7wKRr+NF3woYojCSVaGLetflAOMWq+nfBX5PhfcU7l1IJgCqPi6qKV5VuwXclpyX8h53xuI996IUWszG8I7oeo5W0nDTjpWn+rVkoOwiuRVqpsszlpBkUJOcP/UllyWHD6ppLwPHJi0M1nkue+W4lMVMeElBmwJb5q9PonmCoEFgEYn08zrCeyIOpWqUmm8P/fvAxvb3Az7GURSAUZ/O+ZPT6aaozxiqrQa5rEzr/m++jdjLDN6xYKbUOSWmTdj4U5CaTXEJkYc1v0zgXsYLL1AJAcLyWo+jVivEeZICxFfCMNRnMEDmR1gsDzLCL9r1IbVqlHNcdVAup4gYEVOFm7gT3XpdmGe+bAJkrH1++v+/0ZcedRxZFa86jXtx5D31zqbkYh4zgJNG1AWnAcRx+skO7PHxDmcBYIMR0IhXpWUsu6l0uaU0rvQu5yw+j8W8eexy4roO0ayDEvzGY67Dn8ALIsGv"
 }
