@@ -1,8 +1,8 @@
 {
- "surum": "26.12.232313",
+ "surum": "26.12.241007",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Tahsilat kısayolu, son cariler, tablo klavyesi, sayfa içi Enter",
- "sha256": "df7c4b1081bba0d0cfe1112f8f35af8d2215e8a5961f610c97b6ba4bde954f3b",
- "imza": "UuuiNUNDscu8nX1A7FNlobnywEzasFZRvEKQS/GRUqtc9rNVxmGHJ7ETF3UHUp+nEf9nF6+SDkyqd5ryPHQPNUFpBpbWo5yuH80FvGoLL9rq61OZV0s0oVlpRaAILQ3UB/d+97GtgqFJm5ytTeU7RgxVqsOVGr5BCD+U4GduqF5JKMQa4AlK5od4Slxt545JJPLqKdgm43UqVQDRsVvz4HlDMGGIHZDXoFNVnlIKkfqIUwEj8TN6w786aEvHbMdzOVBTB8euyk5DXMFgeAcz/EXnF7JDyQqdm4hoSOcuWbvuGP1jpJWRVYW9+Q1554GTJF0ZEzgGTUKKchcIeWbTrExBO81iZXlsdYrzpDcQsr22bH9qYHAcupvEPdObwVaV2RiJScvda0safE4dPCJmSr/acp/mdLnSPG7Ejh6ld5FxfCYlJajkZMjHpgEEYMsQIz1DEE58XebpQvj3FkzOrgIJHVJwrStRR5yMz2Yqh0VAWoiFFUORXExksnGK4S5A"
+ "not": "Telefon düzeni: tek satır üst çubuk (arama simgeyle açılır), kaydırılan süzgeç ve işlem satırları, 44 px dokunma alanları, Hayvanlar telefonda kartlarla açılır. Ayarlar'dan kapatılabilir.",
+ "sha256": "71f1a24f415de09240413bb68b47a28811e332a8d13f394aeff7950f81ae34d5",
+ "imza": "fk+F9BW3xM6m/9f1eb+C4An0y5/A+lAUw0Z53YmRs2/dmfBSHuhQq9vfnKk8j9oBTxkhRtb5qXhL8hRdqsbyx6dnc9MmuXtwzU5D62vkWws8cn1xj/y0lrvcJ4SP3DOSTFtugzbFC1mUKwBk0h43Ah3EHSlM60O1EAoEMW16ykOZT0u9ANJuIIOeWUZjEyPNe4tkLeniqYFGIDmjo2Npw8ZXWGeqUq0RvQ7W0vVRfWUHUr3oILcRM9uS4LxEepy/BfQKV5HLRaVkwaS8cZtdE0RnFzGzDzoFdkiT19AVUJu6TybI1xwvaYZNyl0s559GB78UQRviriqgahK77m/EqE21fem96C/HfO+0DCHHejU+zea+KgMz4jIgEk5yvjav95YGnp6deBWO4W/KtLYjDhdTFggF/qQSr5oPh7u4SaQCZaabeSPijj/610TmkDcpJDi5FUJ7x4/9raNjBSixvwZk+rViA200O0dl9SftJhh+c+CDrJGbxzjO52rygt5W"
 }
