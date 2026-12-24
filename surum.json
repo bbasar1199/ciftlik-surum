@@ -1,8 +1,8 @@
 {
- "surum": "26.12.241857",
+ "surum": "26.12.241957",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "PIN deneme sınırı artık her cihaz için ayrı: bir telefondaki hatalı denemeler bilgisayarı ve diğer telefonları kilitlemez.",
- "sha256": "43330436a4dcee6861fd1e49ca57d7b8617ba44dd196454b5b9e2093fc18e82c",
- "imza": "bw62dhjqbcdF6qtOBicCSfLI6WXCquKkJZroYrl0fJ7/G1trrlD+MKznmc5fGVqs25yZuBA1kUpjNtrNS8gc121GWFkAyj2Wvvz2NOE74mDZ3yjavRG2X4i1EDnfvzvfitlDXOpZ9BziBbBL4xBAwz0d/Olc3+7P85VQqF3RsPxP3m28QfNEAPdv7R4JdbW08bT7a3iDkO8zFctR7GH62UKrBQubs/tGYlyE0RwEsBYv5nKHcZpeJyuG2Le/cgpqzxt990J2uPgTdCoBQgHqEmVr1X7AD8IoyHXJ2bWa59wQZSs9vnW85TMY6IjGqeqzjFlT4YsKenfBgXMKqBFg1D5XtZZoMqNFuWBFQ/MCYLNgaq7ju0LbFMPzMGOHOKqxVMX1TV1LRZqTP2a1r2iz/wV2U2veTCQY37pP6tXic7fb0g0eBhFjCt4UaMEaGaaaHjTjvHrj/9r9bJ8H2Hjb5DMwA9HeLZ3TIBNjIxnRjT0sweALOVphWnXn2gD+Z6XH"
+ "not": "Telefona Al yapılan telefonda artık internetsiz kayıt girilir; kayıtlar telefonda bekler, bağlanınca gönderilir.",
+ "sha256": "877f80b9aa44fa077124e39bc31719f2ce9d351ad3f65153ac489a353258397f",
+ "imza": "cpZk0gNLlVi5L+VxGwzx03w9R3uDPcXz1hjcjFCykklVzdPo0tp1ouRKUIPDZXZ8ryzq/fp7NbrdocGSnXRqHljygFPTZOFoIplMwWHAur23XveWPluXhWxMg8MiHwG8xM0p0krIbCiEy+bZsjbgMlbwY75n5cXlfZsHSIjw62iPH4G+ELyQRhB9Z6oqfqNKe/xL2LSphNdWTsxQwbZvindRxt9jE+HA6B86RnRqT6VEWrkEJxw5QXTIlksCE5G93ZVLIr/HkOgFlVHhYdRfsE35Iu85s0PZ9eaCTLCztonc0TNrsIcN3xYUNuQuMgZlM8fMgvsA+6nHdFG+qKwYTUXyZhgX+dLnp9S+YPUeHHRLXeAn5l5ZKgBdxvGswX6BJjwuq+MknvEUceOJtSrA2Nne5izqyN6/A7O8NzVN9z+I2yv7dlKCCnW3py+eFsPxAYrqxpE30IJmC6w/MEJQhZpWzadvmaT+xh5UdKLaQjDN0ecCgNQRrG8eeQYC0vy9"
 }
