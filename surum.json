@@ -1,8 +1,8 @@
 {
- "surum": "26.12.241957",
+ "surum": "26.12.252150",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Telefona Al yapılan telefonda artık internetsiz kayıt girilir; kayıtlar telefonda bekler, bağlanınca gönderilir.",
- "sha256": "877f80b9aa44fa077124e39bc31719f2ce9d351ad3f65153ac489a353258397f",
- "imza": "cpZk0gNLlVi5L+VxGwzx03w9R3uDPcXz1hjcjFCykklVzdPo0tp1ouRKUIPDZXZ8ryzq/fp7NbrdocGSnXRqHljygFPTZOFoIplMwWHAur23XveWPluXhWxMg8MiHwG8xM0p0krIbCiEy+bZsjbgMlbwY75n5cXlfZsHSIjw62iPH4G+ELyQRhB9Z6oqfqNKe/xL2LSphNdWTsxQwbZvindRxt9jE+HA6B86RnRqT6VEWrkEJxw5QXTIlksCE5G93ZVLIr/HkOgFlVHhYdRfsE35Iu85s0PZ9eaCTLCztonc0TNrsIcN3xYUNuQuMgZlM8fMgvsA+6nHdFG+qKwYTUXyZhgX+dLnp9S+YPUeHHRLXeAn5l5ZKgBdxvGswX6BJjwuq+MknvEUceOJtSrA2Nne5izqyN6/A7O8NzVN9z+I2yv7dlKCCnW3py+eFsPxAYrqxpE30IJmC6w/MEJQhZpWzadvmaT+xh5UdKLaQjDN0ecCgNQRrG8eeQYC0vy9"
+ "not": "Küçük bakım güncellemesi",
+ "sha256": "44a8f3901e17b410a52fd2b195369168d5f7a7ba5f6431c03267cf8d62b5a381",
+ "imza": "RJ7A/ya0EPyy15dfbLL/86OZNY/fl+AK97xOQr1gWF2GHov0nkyYS11FcRrV92s5ZuVAVBXQ8ayOdqkFvuPRMiBgCxcohYkj9J2/KKjLhWmeU8VIeJEI0eAi4QvokaqArh8jEu/jWvRpRK6xbNfeBoWfp2y8TV2hQ2N0gDvT+seQFZI/uayCD110TyVGfT4hlhZpBfKuUrdV6QWofQGN74nK1TNOa79uoQ5frPyveasDAFGXk8occEs/QaWxwY0GXL/vpKWjNQkZX/GNF6t2LdmIkteYsKp6SNfDBYD/WzAhcbpKsqt2CocZmPZ4p0/jUOW6RmTDfdfBJyaVixZMPQz292pTfKNTRDEMBp9kA21xRD4hAomI6STAuZGH0rhFx8YcYT1vVdaJIZSjKI+wwvIjmzs1rCu0eS3YLtYzZ1WkxqaFWkrIRiBJ0VNQ7a4CgUWC7cvoeaZiqmvdpYNsYUl63o7RLeqcafROZmgZQld0pa+V1Gl44LIM8th51HUr"
 }
