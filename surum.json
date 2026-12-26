@@ -1,8 +1,8 @@
 {
- "surum": "26.12.262052",
+ "surum": "26.12.262103",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Lisans merkezi bağlantısı: lisans durumu merkezden denetlenir",
- "sha256": "12b8693bc8bfdae67abb7d8217869855f1c4326a6d18a8bd954e7e5db2e04a73",
- "imza": "GddqJZ8LLsGmEJNgLF9U8UVZYFB9MQQ1j+Y8et5TV3vUKOHpXWcyExq9UMFEvosad1EpR38ATCwbi542x1xMzf1CVYo3BLgIvbu2457DfgZzu467LWgiM2u+Omjihl+oHC8iqJ3gBlPJ3/R5/TuLQpoa53AUVZJSRddwnk4JZpGLExtyNrV/xCWCWXPn5EeUxp+URAXJA3pGbkAvezIIMNYxQcvhxhKKME8/1bKXIeQGGraV96QR7mc8TSyTF3BkroEUTST0PWGvATxB5QYkL+7v+QzF1fSPA/kTg/c1xMTZbVUlUiVk9CCu5KJf9fy0mWLlX+wpCGb6dGSbvP85y0pYKnPmrUPkDoBMJL0QAa63oJgEDRvI+XTffBs7Ufw7ZDa4uoSfzTlnZsr5DKnP3CHtQUeDmFcP9+x9DLRdhXagcbN5k9SRwfx1fX/MdyBtaMYvPGAVfcM0jBu5Y0VWei2m6GH2O3VQKjPIzg8fg3kiDCVU7Z5/kKkbRFqpwhKZ"
+ "not": "Lisans kaydına işletme bilgileri eklendi; Ayarlar'a e-posta alanı",
+ "sha256": "f14dc34f4ed860608b9802de29957bf31cbbf9aca2a295ef68a90db081c0a5ce",
+ "imza": "YPqrLEvtiN9W+KkeNU7yDYAZ9xAo+khYwLE2/skPcDa6lfiDNCt6TySQPtFCXtdIbU/gzEZvglPD+PwoqPmp9pmqY5qGPNt/jBSafKxZs62UCrqo6/JjCQMKXO2/TxZzS4nQoj1lMHo1l3EXDdx2HOz4t8yHd+Xb0qOXuh+IUtjj1s73bmL75yfgkzlxbqu6srr7sZzF5qjFajISw4FBqRDo+igTutvm6R6p4Ad5gSyLpBQFvvlVJc6Ti5+D2YSJ0Ngb8j4X9jmxYNAvJ0lLPfCmiE+tp0LCaCx3IdQXIZYb5rtlx/OiZ1UN9xMfSGfVYZEbbByb/qSjibomHyEty+kCc1SivOqSgQ4qj1p6SYayHGmd//TmTRc6peNuGoajyn86/yKUCEIr9rQZlcEYHezoaYU3xOJBvAxpxT1AlLjlpgV9VVXNb6t3OiF1rz2I2HWte3OK+Xx4UAH3xxWr0NLZW/JzyaJGhD/PKZ7nbI6MwcB9EwLxDncUBzDLse+Y"
 }
