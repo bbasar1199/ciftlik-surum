@@ -1,8 +1,8 @@
 {
- "surum": "26.12.262115",
+ "surum": "26.12.262142",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "İşletme bilgisi değişince lisans kaydı daha hızlı güncellenir",
- "sha256": "a70ecf6b4879a945c30286adc3888442dfcdafff120b5fb9e3c4efb5f71a7fbf",
- "imza": "dtqh68fSKt+/5eOzH3mgP7Xw9JXFpPNNQ2xDaBNxR+G2W59NK2qc9RuEVEvzUZfp3ei80JYBDGUeMZXlUBk7oig9h8BGNAdLED0dYj3SBdcQG7Ic+m7Mr62oF4Xbodbjqe7wuT8EnHfyda7x+BWFqOKFdrH9RGd92akCNwuPIXeDOjz7P35p2Tj3sE18CkifBKlwGTNBzMbBuvJj+PjmaHwgJffmTGCpsNsune4grvmz4lCmB84oBASu7AyYRjeRAqNzgmY1cKLwIuNV9P4Py88ol804uufNtoMOqgzx3EN45wJbMtHJ8JBvjhtn3K5hCADsdRCYU/IOYK+9oZb6PhONJInc4e6g+MM+bZRdPLKJcT0KXsGnDa2MVvCo2MQHB19nkbhfqlAlfl6KaL0Hod7yvrjuYV3sbgEmgtOYPuUElKMJ36dkrM5T5LmAcBpEtdRYZA7ntwwYqE6mBlhFjVFa6wVeO0P1b4IsDj4Xhy6kqB461RpVo7xKlXmRker+"
+ "not": "Kılavuz güncellendi: lisans doğrulaması ve gönderilen bilgiler",
+ "sha256": "cfb6889f8c1a7044a0b625d2d3e51f100cc8fece74dd7f200b5415111993724e",
+ "imza": "x6y7ybql1PnSzsjvhVbO/UJ30z/IoarMz40gp4ZAOLGqCekkqGcR/wud2En7iBvruKBm1K/QaDDy6pT/QNF0oR1HfYwSnv9ddT4zuKFFrAIToV2/mD7ihoAFBWugl5CvcMweu0eHAi3mWNhOc10nUtcymWG4mVuDjEsZTWNYfy1GeH1tAv1m6/xEShVJSlPs3OOQ+2RUHkPCcsZ+0Xs4NNQR+6qQwgq5/7RBAqMpI1c3U3eafffYwz3VvkdC/FxdcIfc8FzPwKORxVGHMuqqPcfqVz7i1K1qTjvLwpmQwHIE8ujgC+6l3ULsJz9P2VzXAPnes6Fl8/ki/1YCQ+vgrU0LlWLu6p5sXIxsfQJ6WAIzfyCY2+4rM6W0PfgGgEWjGYL281+zYnHtMk9HEJS1+jlMpXh/WJWyW0VXI8LIHV7Nz+vziF2Nohq9RrtzHrWDROzzykD4XP+CkukCVLtydFL01m1CuathouuPMrASmK9fOqK4Wn5BfrVBPEMUS7cV"
 }
