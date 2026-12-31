@@ -1,8 +1,8 @@
 {
- "surum": "26.12.311235",
+ "surum": "27.01.010125",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Silinen kaydı Geri al ile döndürme, bildirim düğmeleri düzeltildi, telefonda küçük satış kartı, hayvan kartında önceki/sonraki",
- "sha256": "a6e21edb3b4c1ff95c04439e4385545ba536f57f8949aac07ca6e98c31cf6270",
- "imza": "J/oUaEoSk0vq9yUBErh55KdaA6aBYLZSJG5sqcKokDCiRH2NxKgGZfeAlT6WJppdNc9h87Q6hG0YRpPEkAg1h/ga6IL42t5DRO5mXQQFkpvRavRuoPqN/803jff1rMG2aAWu9CqSri0jD+gU0c4qJzc2TUl6laAP2C4AiF5dl7PxK5YdaSUuTN1QBrSpfTZMzta6b5r2TBbEIUVmnytHop2tUctJQrcCXrFz36c8FTwicogc7ybzszQCyVrH5IwAfKKnwmVEOmrD0UKVCAn17G9bTOmVNTX20A+7VGY1D/nNnSpYFs90Of7PPT5cjkVrzwKKxAfNVpvMKng/j2fr1jkDCYEKZ3IkQuKHbjANZ+Lx+ASJToFNHrdW0uLLNylWks9rqsZIoA5WD7KKKla3WL+sN/DfuLEom3zqH2eZFKtT0usrobVBMKoCNgdhpak86acOvdoUVTHGRHlkUCS2IFnOQdpba7sPoaidKF6KIaaDrlqiT88iWU+N/mrY6luW"
+ "not": "Telefondaki kopya veri değişince kendiliğinden yenilenir; güncellerken PIN sorulmaz.",
+ "sha256": "fd20545415c5f544882001ccf4eec1b0e59bfcf63e0ad67b7114cd20e4040824",
+ "imza": "RFMVnyY+aQAbDXKyyFomd5c+bMo8cFtrJPEG6rx4MsN+ZKEAbxR8epj12G1DzojvYL3u8eCmaudvb/V2BslHQRiaRJ2ARy5V3RI0IIiKYsNed1TAlZpHPnwO1Mgs7gIz4Y9PXZGrVcR0bVNrtmewiSNgWeNTX5iqfAAxvEurpqgPAIl9a8d4zg3IZOsKpMrbw1dOMLxcDsf/oolMQYSkg9lDX81GxQfeGxE/wFefLUQj8dP1SiaS6OZBzkgWnCQTh9S0ggzq+ZewowJJN4xbUcfNovYzgDDXnvHBpidNc3lI3uDrPCyOIUsKIaJ0FcRL0A4vLWWGZYYszNZ+OF98vxN8bJ4NR6x9a5P11lr/4M0I0ouUvPY8hpxw9GqxYM+Sf393AiEKjtKGVuoAhb2JBZf+nKSlTTlLNynbrBVi9Iin86wtu6uYYNWDOB1Osb4wJsFfL1fyx7K+lykIUJVPoG8h4qelPQqyn/96zSUsyEpb0IT8CnDVzL/wGKa3ExXX"
 }
