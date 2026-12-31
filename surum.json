@@ -1,8 +1,8 @@
 {
- "surum": "26.12.302357",
+ "surum": "26.12.310750",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Daha hizli calisir; ahir modunda bugunku isler yerinde tamamlanir; toplu sagimda sabah ve aksam ayri saklanir; kayit guvenligi ve kucuk hatalar duzeltildi",
- "sha256": "483aaa09944d69d3e362480c52773fc259ca2f4ac09675fbe8152305ff6ca9cf",
- "imza": "oZo1YdhBDT0A4dkE8Pt8zVS00GoFzphanZoDkGLCqCnrcD5y/E0c48FohZBsokkUBMeLSkJIIABYrZJE1K1bGbJ2Rf1SwMGO25gHj+C3Nxj7VfHZmUpYtbbavfUC1vssUP8E4qdfEzPGvhRYuXS5xyYxPjWQWcmqU9e9Gea0RFaVj4tIVUthsPXFAum4bxuANMU5BLKbnd6UXCDIP6SG8CabTAv2j/jqNLw8Lp5jX+BTNW4OlqFlvnMAVmk6MGZOQAQdBRqMxSSKHbzruNk8PvppKoO3YsaXaqeFj92Vyvz7cSKjtaWj7AHh+Dn1aIf4lZDFKsEstPX6OUC25FxBY4IlUA+2+2/oQPzNPmy5Pgru9zBOuMQd8n9G+rH12ax+CJ0g346JpH7D5RlMZssITN7UdLz+codD/DiTtyIiqpGQl2FBarALyQTF7nygbQuiAJh3BnGv/sPdOrIzPT9UgnwG3yUeh0JEi5ieFQAXqtUT0QsMoXbW4+y9u7uf4j5V"
+ "not": "Listelerde devamını göster, hayvan ve stok formlarında F4 ile yeni kayıt, seçim kutusunda yazarak arama, hız iyileştirmeleri",
+ "sha256": "7b15047a576a554b7196181668d1b15ad4a1ee00c326f2d32781d60083119131",
+ "imza": "zABhAZmT/Wvh2fiWWxzlyR4pg8ICq6n9vZm8zUAIUjxW9pi71u/DnLKsoQweRnnryuk/JSkKWpL99EyXlvnL6H2YScO0e9j9h4oPmR1Jbv/4wSBrF5uvMahZ5/wX8h9oXhfpVofxxwvWEf9Id3VaYcUUGrULMRpMUTBErh3woEvSHk6lLG/76zrqNtBZ8nYOBp/n8LFZO0X6s84+K2cdqTpK3coWbWaz+CHraXpz1RF0DevPDr1sDCA3ypDpJcQ48F0hchRU5eiT9o0GgHAdGJ2XQOwC8Zwl8hYyblVOdbhNmEftu1zx8f/ib1tuv++ttPdzz0ggih1zUvjs1ZuuD8FB6NCX16N4rnwkW47iB36ZURPakEOpxWCsGUiqgyq6kvWAKK9YojMR72JeYwpZRJdanpcAqWoakBLjcQWvQlrFvpkyTsz44Fb80Cv4ls1IhF4tZTntFMVMw+aTYlOUg2BZ49OXlzlwtFu0VovxSxRZ1SPSvT07A+a1U6/B5/bA"
 }
