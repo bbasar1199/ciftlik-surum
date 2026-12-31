@@ -1,8 +1,8 @@
 {
- "surum": "26.12.310750",
+ "surum": "26.12.311235",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Listelerde devamını göster, hayvan ve stok formlarında F4 ile yeni kayıt, seçim kutusunda yazarak arama, hız iyileştirmeleri",
- "sha256": "7b15047a576a554b7196181668d1b15ad4a1ee00c326f2d32781d60083119131",
- "imza": "zABhAZmT/Wvh2fiWWxzlyR4pg8ICq6n9vZm8zUAIUjxW9pi71u/DnLKsoQweRnnryuk/JSkKWpL99EyXlvnL6H2YScO0e9j9h4oPmR1Jbv/4wSBrF5uvMahZ5/wX8h9oXhfpVofxxwvWEf9Id3VaYcUUGrULMRpMUTBErh3woEvSHk6lLG/76zrqNtBZ8nYOBp/n8LFZO0X6s84+K2cdqTpK3coWbWaz+CHraXpz1RF0DevPDr1sDCA3ypDpJcQ48F0hchRU5eiT9o0GgHAdGJ2XQOwC8Zwl8hYyblVOdbhNmEftu1zx8f/ib1tuv++ttPdzz0ggih1zUvjs1ZuuD8FB6NCX16N4rnwkW47iB36ZURPakEOpxWCsGUiqgyq6kvWAKK9YojMR72JeYwpZRJdanpcAqWoakBLjcQWvQlrFvpkyTsz44Fb80Cv4ls1IhF4tZTntFMVMw+aTYlOUg2BZ49OXlzlwtFu0VovxSxRZ1SPSvT07A+a1U6/B5/bA"
+ "not": "Silinen kaydı Geri al ile döndürme, bildirim düğmeleri düzeltildi, telefonda küçük satış kartı, hayvan kartında önceki/sonraki",
+ "sha256": "a6e21edb3b4c1ff95c04439e4385545ba536f57f8949aac07ca6e98c31cf6270",
+ "imza": "J/oUaEoSk0vq9yUBErh55KdaA6aBYLZSJG5sqcKokDCiRH2NxKgGZfeAlT6WJppdNc9h87Q6hG0YRpPEkAg1h/ga6IL42t5DRO5mXQQFkpvRavRuoPqN/803jff1rMG2aAWu9CqSri0jD+gU0c4qJzc2TUl6laAP2C4AiF5dl7PxK5YdaSUuTN1QBrSpfTZMzta6b5r2TBbEIUVmnytHop2tUctJQrcCXrFz36c8FTwicogc7ybzszQCyVrH5IwAfKKnwmVEOmrD0UKVCAn17G9bTOmVNTX20A+7VGY1D/nNnSpYFs90Of7PPT5cjkVrzwKKxAfNVpvMKng/j2fr1jkDCYEKZ3IkQuKHbjANZ+Lx+ASJToFNHrdW0uLLNylWks9rqsZIoA5WD7KKKla3WL+sN/DfuLEom3zqH2eZFKtT0usrobVBMKoCNgdhpak86acOvdoUVTHGRHlkUCS2IFnOQdpba7sPoaidKF6KIaaDrlqiT88iWU+N/mrY6luW"
 }
