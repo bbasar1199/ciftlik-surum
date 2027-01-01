@@ -1,8 +1,8 @@
 {
- "surum": "27.01.010125",
+ "surum": "27.01.010709",
  "adres": "https://github.com/bbasar1199/ciftlik-surum",
  "exe": "https://raw.githubusercontent.com/bbasar1199/ciftlik-surum/main/CiftlikDefteri-Kurulum.exe",
- "not": "Telefondaki kopya veri değişince kendiliğinden yenilenir; güncellerken PIN sorulmaz.",
- "sha256": "fd20545415c5f544882001ccf4eec1b0e59bfcf63e0ad67b7114cd20e4040824",
- "imza": "RFMVnyY+aQAbDXKyyFomd5c+bMo8cFtrJPEG6rx4MsN+ZKEAbxR8epj12G1DzojvYL3u8eCmaudvb/V2BslHQRiaRJ2ARy5V3RI0IIiKYsNed1TAlZpHPnwO1Mgs7gIz4Y9PXZGrVcR0bVNrtmewiSNgWeNTX5iqfAAxvEurpqgPAIl9a8d4zg3IZOsKpMrbw1dOMLxcDsf/oolMQYSkg9lDX81GxQfeGxE/wFefLUQj8dP1SiaS6OZBzkgWnCQTh9S0ggzq+ZewowJJN4xbUcfNovYzgDDXnvHBpidNc3lI3uDrPCyOIUsKIaJ0FcRL0A4vLWWGZYYszNZ+OF98vxN8bJ4NR6x9a5P11lr/4M0I0ouUvPY8hpxw9GqxYM+Sf393AiEKjtKGVuoAhb2JBZf+nKSlTTlLNynbrBVi9Iin86wtu6uYYNWDOB1Osb4wJsFfL1fyx7K+lykIUJVPoG8h4qelPQqyn/96zSUsyEpb0IT8CnDVzL/wGKa3ExXX"
+ "not": "Görünüm düzeltmeleri: e-posta kutusu, satış penceresinin alt bölümü ve rapor kartları.",
+ "sha256": "ea8c39234fe4f86be7aa5acdd665108438461783e19601e02baa9161590676ec",
+ "imza": "ujg/nGb9Cjy//pIG3AGNLBrTOyyFu35USJT6ZUd9g5wFo0T74RPBwr7IxZe0z3UA0Y4X3C3mUJaNvUHcIfdQeB/y5A+90F3m0LqosXcZ1IP61YSW2r2Bf0RgQfKmGwtfQkyzOiRNCWX97dveOJnC0CMAs5qCekayTsNYGKZGSbXnazkSo8APC1J11g16SfFryW3chUWdplMe3lP3xwl7uAtsjfx9U9lgVWNb8p1viXxBATvzgjnFF8NBtV9MWG3/xpgvK/oM0iip3Trzo5jf72uV0gC/85bzAY5DxIjrr4uVpVEW6paIsR+HLgFmAdV2OrSW8+jHq7DfxXRYEiKB8gluA/g2doSXsbe4vFx90qC2aorD/znHb/ginY6EH0TacLM9cDAc01Pcus39TOdjZi2rmzq7pzE12VFnbODfT2IrAKnb1ARctMe0xP6kgFlDuw6ugxEY5Vbwi/WjzigLea/N5HaBFzwYGWcGPJWeUyT1YpNrYO0qZgmzyRmsrMoX"
 }
